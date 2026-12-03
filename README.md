@@ -51,12 +51,12 @@ The following analysis was performed:
 
 The project includes the following visualizations created using Plotly:
 
-1. Monthly Sales Analysis ![Monthly Sales Analysis Visualization](Images/Monthly Sales Analysis.png)
-2. Sales Analysis by Category ![Sales Analysis by Category Visualization](Images/Sales Analysis by Category.png)
-3. Sales Analysis by Sub-Category ![Sales Analysis by Sub-Category Visualization](Images/Sales Analysis by Sub-Category.png)
-4. Monthly Profit Analysis ![Monthly Profit Analysis Visualization](Images/Monthly Profit Analysis.png)
-5. Profit Analysis by Category ![Profit Analysis by Category Visualization](Images/Profit Analysis by Category.png)
-6. Profit Analysis by Sub-Category ![Profit Analysis by Sub-Category Visualization](Images/Profit Analysis by Sub-Category.png)
+1. Monthly Sales Analysis ![Monthly Sales Analysis Visualization](Images/Monthly%20Sales%20Analysis.png)
+2. Sales Analysis by Category ![Sales Analysis by Category Visualization](Images/Sales%20Analysis%20by%20Category.png)
+3. Sales Analysis by Sub-Category ![Sales Analysis by Sub-Category Visualization](Images/Sales%20Analysis%20by%20Sub-Category.png)
+4. Monthly Profit Analysis ![Monthly Profit Analysis Visualization](Images/Monthly%20Profit%20Analysis.png)
+5. Profit Analysis by Category ![Profit Analysis by Category Visualization](Images/Profit%20Analysis%20by%20Category.png)
+6. Profit Analysis by Sub-Category ![Profit Analysis by Sub-Category Visualization](Images/Profit%20Analysis%20by%20Sub-Category.png)
 
 ## Conclusion
 
