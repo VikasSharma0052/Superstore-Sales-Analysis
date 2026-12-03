@@ -61,9 +61,3 @@ The project includes the following visualizations created using Plotly:
 ## Conclusion
 
 This project helped me analyze sales and profit performance across different product categories, sub-categories, months, and customer segments. It also helped identify products and categories with low or negative profitability using Python and data visualization.
-
-## Author
-
-**Vikas Sharma**
-
-GitHub: [VikasSharma0052](https://github.com/VikasSharma0052)
